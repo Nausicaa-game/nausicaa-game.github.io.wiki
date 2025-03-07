@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/icon-white.png" width="150" alt="Nausicaa Game Logo">
+  <img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/icon-white.png" width="150" alt="Nausicaa Game Logo">
   <h1>🏹 NAUSICAA 🔮</h1>
   <h3>Mythological Strategy Board Game</h3>
   
@@ -23,7 +23,7 @@
 Nausicaa is a turn-based, deck-building strategy game that brings mythological beings to life on a dynamic 10x8 battlefield. Inspired by chess and mythological warfare, players build decks, manage mana, and strategically deploy legendary creatures to defeat their opponent.
 
 <p align="center">
-  <img src="./assets/gameplay.gif" width="500" alt="Nausicaa Gameplay">
+  <img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/gameplay.gif" width="500" alt="Nausicaa Gameplay">
 </p>
 
 ## Core Components
@@ -35,7 +35,7 @@ Nausicaa is a turn-based, deck-building strategy game that brings mythological b
   - Top two rows (Red): Player 2's deployment area
 
 <p align="center">
-  <img src="./assets/board.svg" width="400" alt="Nausicaa Game Board">
+  <img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/board.svg" width="400" alt="Nausicaa Game Board">
 </p>
 
 ### Objective
@@ -78,7 +78,7 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
     <th colspan="3">Royal Unit</th>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/oracle.svg" width="60" alt="Oracle"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/oracle.svg" width="60" alt="Oracle"></td>
     <td width="120"><strong>Oracle</strong><br><span style="color:#c9a01c">Cost: Free</span></td>
     <td>The royal unit that must be protected. Moves to 8 surrounding squares for 1 mana (2 mana to dash). Losing this unit results in defeat.</td>
   </tr>
@@ -93,17 +93,17 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
     <th colspan="3">Low-Cost Units (1 Mana)</th>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/gobelin.svg" width="60" alt="Goblin"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/gobelin.svg" width="60" alt="Goblin"></td>
     <td width="120"><strong>Goblin</strong><br><span style="color:#c9a01c">Cost: 1 Mana</span></td>
     <td>Basic offensive unit. Moves forward up to 3 squares and attacks in 4 lateral directions.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/harpy.svg" width="60" alt="Harpy"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/harpy.svg" width="60" alt="Harpy"></td>
     <td width="120"><strong>Harpy</strong><br><span style="color:#c9a01c">Cost: 1 Mana</span></td>
     <td>Moves in 8 surrounding squares. Special ability: One-time explosive attack that destroys surrounding units and itself. Caution: Friendly fire possible.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/naiad.svg" width="60" alt="Naiad"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/naiad.svg" width="60" alt="Naiad"></td>
     <td width="120"><strong>Naiad</strong><br><span style="color:#c9a01c">Cost: 1 Mana</span></td>
     <td>Support unit. Draw a card on spawn and when destroyed. Cannot attack.</td>
   </tr>
@@ -118,17 +118,17 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
     <th colspan="3">Strategic Units (2 Mana)</th>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/griffin.svg" width="60" alt="Griffin"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/griffin.svg" width="60" alt="Griffin"></td>
     <td width="120"><strong>Griffin</strong><br><span style="color:#c9a01c">Cost: 2 Mana</span></td>
     <td>Hops 2 squares laterally. Draw a card if jumping over any unit.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/siren.svg" width="60" alt="Siren"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/siren.svg" width="60" alt="Siren"></td>
     <td width="120"><strong>Siren</strong><br><span style="color:#c9a01c">Cost: 2 Mana</span></td>
     <td>Limited lateral movement. Attacks simultaneously in 4 diagonal squares. Caution: Friendly fire possible.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/centaur.svg" width="60" alt="Centaur"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/centaur.svg" width="60" alt="Centaur"></td>
     <td width="120"><strong>Centaur</strong><br><span style="color:#c9a01c">Cost: 2 Mana</span></td>
     <td>Can pull any unit 2 squares closer. Uses 1 mana to activate this ability.</td>
   </tr>
@@ -143,12 +143,12 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
     <th colspan="3">Ranged Units (3 Mana)</th>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/archer.svg" width="60" alt="Archer"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/archer.svg" width="60" alt="Archer"></td>
     <td width="120"><strong>Archer</strong><br><span style="color:#c9a01c">Cost: 3 Mana</span></td>
     <td>Moves laterally. Attacks with 3-square diagonal range.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/phoenix.svg" width="60" alt="Phoenix"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/phoenix.svg" width="60" alt="Phoenix"></td>
     <td width="120"><strong>Phoenix</strong><br><span style="color:#c9a01c">Cost: 3 Mana</span></td>
     <td>Can only spawn/move/attack on specific (dark) tiles. Diagonal movement.</td>
   </tr>
@@ -163,17 +163,17 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
     <th colspan="3">Special Ability Units (4-6 Mana)</th>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/shapeshifter.svg" width="60" alt="Shapeshifter"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/shapeshifter.svg" width="60" alt="Shapeshifter"></td>
     <td width="120"><strong>Shapeshifter</strong><br><span style="color:#c9a01c">Cost: 4 Mana</span></td>
     <td>Can swap places with any unit. Cannot swap with Oracle or attack during the same turn.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/seer.svg" width="60" alt="Seer"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/seer.svg" width="60" alt="Seer"></td>
     <td width="120"><strong>Seer</strong><br><span style="color:#c9a01c">Cost: 4 Mana</span></td>
     <td>Generates extra mana each turn. Cannot move or attack.</td>
   </tr>
   <tr>
-    <td width="80" align="center"><img src="./assets/pions/titan.svg" width="60" alt="Titan"></td>
+    <td width="80" align="center"><img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/pions/titan.svg" width="60" alt="Titan"></td>
     <td width="120"><strong>Titan</strong><br><span style="color:#c9a01c">Cost: 6 Mana</span></td>
     <td>Destroys surrounding units on spawn. Powerful ranged attack with area effect.</td>
   </tr>
@@ -195,7 +195,7 @@ Eliminate the opponent's **Oracle** (King equivalent) to win the game.
 - **Friendly Fire**: Enabled by default
 
 <!-- <p align="center">
-  <img src="./assets/hero.png" width="500" alt="Nausicaa Hero Image">
+  <img src="https://raw.githubusercontent.com/Nausicaa-game/nausicaa-game.github.io/refs/heads/main/assets/hero.png" width="500" alt="Nausicaa Hero Image">
 </p> -->
 
 ## ✨ Feature Highlights
